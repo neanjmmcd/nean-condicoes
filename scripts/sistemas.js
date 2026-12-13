@@ -2,7 +2,7 @@
  * Cada alvo tem: id, rotulo, vantagem (se aceita vantagem/desvantagem) e unidade (opcional, só texto).
  * Qualquer sistema ainda pode usar "Campo da ficha" (caminho livre, só soma). */
 
-import { t } from "./util.js";
+import { t, ligado } from "./util.js";
 
 const loc = v => game.i18n.localize(typeof v === "string" ? v : (v?.label ?? v?.name ?? ""));
 const sinal = n => (n >= 0 ? `+${n}` : `${n}`);
@@ -180,6 +180,7 @@ export function acharAlvo(id) {
 
 /** Mudanças de ActiveEffect (sistemas que usam os efeitos do Foundry) */
 export function changesDa(cond) {
+  if (!ligado("efeitosFicha")) return [];
   const s = sistema();
   const out = [];
   for (const e of cond.efeitos ?? []) {
@@ -197,6 +198,7 @@ export function changesDa(cond) {
 
 /** Regras do PF2e */
 export function regrasDa(cond) {
+  if (!ligado("efeitosFicha")) return [];
   const out = [];
   for (const e of cond.efeitos ?? []) {
     const valor = Number(e.valor) || 0;

@@ -1,6 +1,6 @@
 /* Registro das condições no menu do token, aplicar/remover, contador de turnos e aviso no chat */
 
-import { ID, PREFIXO, t, esc, paraHTML, statusId, normalizar, nomeComDuracao } from "./util.js";
+import { ID, PREFIXO, t, esc, paraHTML, statusId, normalizar, nomeComDuracao, ligado } from "./util.js";
 import { sistema, changesDa, regrasDa, textoEfeito } from "./sistemas.js";
 
 let originais = null;   // condições do sistema, guardadas na primeira vez
@@ -43,8 +43,9 @@ export function registrar() {
   if (!originais) originais = valores.filter(s => !String(s?.id ?? "").startsWith(PREFIXO));
 
   const morto = CONFIG.specialStatusEffects?.DEFEATED ?? "dead";
-  const base = game.settings.get(ID, "modo") === "minhas" ? originais.filter(s => s.id === morto) : originais;
-  const nossas = condicoes().map((c, i) => ({
+  const noMenu = ligado("menuToken");
+  const base = noMenu && game.settings.get(ID, "modo") === "minhas" ? originais.filter(s => s.id === morto) : originais;
+  const nossas = !noMenu ? [] : condicoes().map((c, i) => ({
     id: statusId(c),
     name: c.nome,
     img: c.img,
@@ -113,7 +114,7 @@ export function prepararEfeito(effect) {
 
 /** Depois de editar: atualiza a condição onde ela já está aplicada (atores do mundo e tokens da cena) */
 export async function sincronizar(cond) {
-  if (!game.user.isGM || !cond) return;
+  if (!game.user.isGM || !cond || !ligado("sincronizar")) return;
   const atores = new Set(game.actors.contents);
   for (const tk of canvas?.scene?.tokens ?? []) if (!tk.actorLink && tk.actor) atores.add(tk.actor);
   for (const a of atores) {
@@ -139,7 +140,7 @@ function avancou(anterior, atual) {
 
 /** No começo do turno de uma criatura, desconta 1 das condições dela */
 export async function aoMudarTurno(combat, anterior, atual) {
-  if (!game.users.activeGM?.isSelf || !combat.started) return;
+  if (!game.users.activeGM?.isSelf || !combat.started || !ligado("contarTurnos")) return;
   if (!avancou(anterior, atual)) return;
   const actor = combat.combatants.get(atual.combatantId)?.actor;
   if (!actor) return;

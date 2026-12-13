@@ -132,6 +132,30 @@
       "contador": {
         "nome": "Número de turnos no token",
         "dica": "Mostra quantos turnos faltam sobre o ícone da condição no token."
+      },
+      "menuToken": {
+        "nome": "Condições no menu do token",
+        "dica": "Desligado: as suas condições saem do menu do token (o menu volta a ser só o do sistema). Ainda dá para aplicar pela janela do módulo e por macro."
+      },
+      "efeitosFicha": {
+        "nome": "Efeitos na ficha",
+        "dica": "Desligado: as condições não mudam a ficha (sem bônus, penalidade, vantagem ou desvantagem); só ícone, nome, descrição e duração. Vale para as condições aplicadas depois."
+      },
+      "contarTurnos": {
+        "nome": "Contar turnos no combate",
+        "dica": "Desligado: o número de turnos não desce e a condição não sai sozinha."
+      },
+      "nomeDuracao": {
+        "nome": "Duração no nome",
+        "dica": "Mostra a duração no nome da condição na ficha, por exemplo Abalado (3) ou Inspirado (1h)."
+      },
+      "sincronizar": {
+        "nome": "Atualizar ao editar",
+        "dica": "Ao editar uma condição, atualiza também onde ela já está aplicada (atores e tokens da cena)."
+      },
+      "botaoControles": {
+        "nome": "Botão nos controles dos tokens",
+        "dica": "Botão para abrir as condições nos controles da cena (só o mestre vê). Recarrega o Foundry."
       }
     },
     "Exemplo": {

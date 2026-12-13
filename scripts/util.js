@@ -6,6 +6,11 @@ export function t(chave, dados) {
   return dados ? game.i18n.format(k, dados) : game.i18n.localize(k);
 }
 
+/** Chave liga/desliga das configurações (ligada se ainda não existir) */
+export function ligado(chave) {
+  try { return game.settings.get(ID, chave) !== false; } catch { return true; }
+}
+
 export function esc(s) {
   return foundry.utils.escapeHTML(String(s ?? ""));
 }
@@ -63,6 +68,7 @@ export function normalizar(c) {
 
 /** "Nome (3)" ou "Nome (1h)" */
 export function nomeComDuracao(cond, restante) {
+  if (!ligado("nomeDuracao")) return cond.nome;
   if (cond.duracao.tipo === "turnos") return `${cond.nome} (${restante ?? cond.duracao.turnos})`;
   if (cond.duracao.tipo === "texto" && cond.duracao.texto) return `${cond.nome} (${cond.duracao.texto})`;
   return cond.nome;

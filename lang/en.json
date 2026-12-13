@@ -132,6 +132,30 @@
       "contador": {
         "nome": "Turn count on the token",
         "dica": "Shows how many turns are left over the condition icon on the token."
+      },
+      "menuToken": {
+        "nome": "Conditions in the token menu",
+        "dica": "Off: your conditions leave the token menu (it goes back to the system's only). You can still apply them from the module window and by macro."
+      },
+      "efeitosFicha": {
+        "nome": "Effects on the sheet",
+        "dica": "Off: conditions do not change the sheet (no bonus, penalty, advantage or disadvantage); only icon, name, description and duration. Applies to conditions applied afterwards."
+      },
+      "contarTurnos": {
+        "nome": "Count turns in combat",
+        "dica": "Off: the turn count does not go down and the condition does not end by itself."
+      },
+      "nomeDuracao": {
+        "nome": "Duration in the name",
+        "dica": "Shows the duration in the condition name on the sheet, e.g. Shaken (3) or Inspired (1h)."
+      },
+      "sincronizar": {
+        "nome": "Update when edited",
+        "dica": "When you edit a condition, also updates it where it is already applied (actors and scene tokens)."
+      },
+      "botaoControles": {
+        "nome": "Button in the token controls",
+        "dica": "Button to open the conditions in the scene controls (GM only). Reloads Foundry."
       }
     },
     "Exemplo": {

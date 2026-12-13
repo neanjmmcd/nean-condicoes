@@ -5,7 +5,7 @@ penalidade, vantagem ou desvantagem e duração) e elas aparecem no **menu de co
 token), junto com as do sistema ou no lugar delas. Funciona em qualquer sistema, com ajustes prontos para
 **D&D 5e**, **Pathfinder 2e** e **A Nova Ordem**.
 
-> Em desenvolvimento (v0.1.0).
+> Em desenvolvimento (v0.1.1).
 
 ## Instalação
 
@@ -83,6 +83,18 @@ desligar.
 | Avisar no chat | Personagens para todos, NPCs só para o mestre | Mensagem quando a condição entra, com efeitos, duração e descrição. Também: para todos, só para o mestre, não avisar |
 | Avisar quando sai | Só quando os turnos acabam | Ou **Sempre** (também quando alguém desativa) |
 | Número de turnos no token | Ligado | Número sobre o ícone da condição (cada jogador escolhe) |
+
+Chaves liga/desliga, todas ligadas por padrão. Se algo conflitar com o sistema ou com outro módulo, desligue só a
+parte que deu problema:
+
+| Chave | Desligada |
+|---|---|
+| Condições no menu do token | As suas saem do menu do token; ainda dá para aplicar pela janela e por macro |
+| Efeitos na ficha | As condições não mudam a ficha (só ícone, nome, descrição e duração), nas aplicadas depois |
+| Contar turnos no combate | O número de turnos não desce e a condição não sai sozinha |
+| Duração no nome | O nome fica sem o "(3)" ou "(1h)" |
+| Atualizar ao editar | Editar uma condição não muda as que já estão aplicadas |
+| Botão nos controles dos tokens | Tira o botão (recarrega o Foundry) |
 
 ## Importar e exportar
 

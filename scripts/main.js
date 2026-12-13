@@ -1,6 +1,6 @@
 /* Condições de Nean — condições criadas pelo mestre, no menu de condições do token, em qualquer sistema */
 
-import { ID, PREFIXO, t } from "./util.js";
+import { ID, PREFIXO, t, ligado } from "./util.js";
 import {
   registrar, condicoes, porStatus, estaAtiva, aplicar, usaItens,
   prepararEfeito, aoMudarTurno, aoCriar, aoApagar
@@ -31,6 +31,18 @@ Hooks.once("init", () => {
     choices: { junto: "NEAN_CONDICOES.Config.modo.junto", minhas: "NEAN_CONDICOES.Config.modo.minhas" },
     onChange: () => registrar()
   });
+
+  // Chaves liga/desliga: se algo conflitar com o sistema ou outro módulo, dá para desligar só aquela parte
+  const chave = (nome, onChange, extra = {}) => game.settings.register(ID, nome, {
+    name: `NEAN_CONDICOES.Config.${nome}.nome`, hint: `NEAN_CONDICOES.Config.${nome}.dica`,
+    scope: "world", config: true, type: Boolean, default: true, onChange, ...extra
+  });
+  chave("menuToken", () => registrar());
+  chave("efeitosFicha", () => registrar());
+  chave("contarTurnos");
+  chave("nomeDuracao");
+  chave("sincronizar");
+  chave("botaoControles", null, { requiresReload: true });
 
   game.settings.register(ID, "anunciar", {
     name: "NEAN_CONDICOES.Config.anunciar.nome", hint: "NEAN_CONDICOES.Config.anunciar.dica",
@@ -85,7 +97,7 @@ Hooks.once("ready", () => {
 /* Botão na barra de controles (tokens), só o mestre */
 Hooks.on("getSceneControlButtons", controls => {
   const tok = controls.tokens;
-  if (!tok || !game.user.isGM) return;
+  if (!tok || !game.user.isGM || !ligado("botaoControles")) return;
   tok.tools[ID] = {
     name: ID,
     title: "NEAN_CONDICOES.Titulo",
@@ -119,6 +131,7 @@ Hooks.on("renderTokenHUD", (hud, html) => {
 });
 
 function ajustarHUD(hud, raiz) {
+  if (!ligado("menuToken")) return;
   const actor = hud.actor ?? hud.object?.actor;
   for (const el of raiz.querySelectorAll(`.effect-control[data-status-id^="${PREFIXO}"]`)) {
     const cond = porStatus(el.dataset.statusId);
