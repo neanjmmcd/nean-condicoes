@@ -1,0 +1,168 @@
+{
+  "NEAN_CONDICOES": {
+    "Titulo": "Condições de Nean",
+    "Grupo": {
+      "Geral": "Geral",
+      "ValorAtributo": "Valor do atributo",
+      "TesteAtributo": "Testes de atributo",
+      "Resistencia": "Resistências",
+      "Pericias": "Perícias",
+      "PericiasPct": "Perícias (%)",
+      "Penalidades": "Penalidades (%)",
+      "Outros": "Outros"
+    },
+    "Alvo": {
+      "Ataque": "Ataques",
+      "Dano": "Dano",
+      "CA": "Classe de Armadura",
+      "Iniciativa": "Iniciativa",
+      "TodosTestes": "Todos os testes de atributo",
+      "TodasResistencias": "Todas as resistências",
+      "TodasPericias": "Todas as perícias",
+      "Deslocamento": "Deslocamento",
+      "Percepcao": "Percepção",
+      "CDMagia": "CD de magia",
+      "Campo": "Campo da ficha (caminho)"
+    },
+    "Efeito": {
+      "Vantagem": "Vantagem em {alvo}",
+      "Desvantagem": "Desvantagem em {alvo}"
+    },
+    "Modo": {
+      "Bonus": "Bônus / penalidade",
+      "Vantagem": "Vantagem",
+      "Desvantagem": "Desvantagem"
+    },
+    "TipoPf2e": {
+      "untyped": "Sem tipo",
+      "circumstance": "Circunstância",
+      "status": "Estado (status)",
+      "item": "Item"
+    },
+    "Duracao": {
+      "Livre": "Até desativar",
+      "Turnos": "Turnos",
+      "Texto": "Tempo (texto)",
+      "Dica": {
+        "livre": "Fica no token até alguém desativar.",
+        "turnos": "Em combate, desconta 1 no começo de cada turno da criatura. Chegou a zero, a condição sai sozinha. Fora de combate o número fica parado.",
+        "texto": "Só um texto para lembrar (15m, 1h, 1 dia). Não conta sozinho: desative quando o tempo acabar."
+      }
+    },
+    "Editor": {
+      "Nova": "Nova",
+      "NovaNome": "Nova condição",
+      "Importar": "Importar arquivo",
+      "Exportar": "Exportar todas",
+      "Vazio": "Nenhuma condição ainda. Clique em Nova ou comece pelos exemplos.",
+      "Exemplos": "Carregar exemplos",
+      "Sistema": "Ajustes prontos para {nome}.",
+      "SistemaGenerico": "Sistema sem ajustes prontos: use Campo da ficha para bônus.",
+      "Escolha": "Escolha uma condição na lista ou crie uma nova.",
+      "ResumoTurnos": "{n} turnos",
+      "SemEfeito": "só descrição",
+      "Subir": "Subir",
+      "Descer": "Descer",
+      "Nome": "Nome",
+      "Imagem": "Imagem",
+      "TrocarImagem": "Escolher imagem",
+      "Cor": "Cor",
+      "SemCor": "sem cor",
+      "Duracao": "Duração",
+      "Efeitos": "Efeitos na ficha",
+      "AddEfeito": "Adicionar efeito",
+      "SemEfeitoDica": "Sem efeito: a condição só mostra o ícone, a descrição e a duração.",
+      "EfeitosDica": "Valor positivo é bônus, negativo é penalidade. Vantagem e desvantagem só aparecem onde o sistema tem.",
+      "EfeitosDicaGenerico": "Este sistema não tem ajustes prontos. Em Campo da ficha, escreva o caminho do valor (ex.: system.abilities.str.value) para somar.",
+      "ValorDica": "Positivo: bônus. Negativo: penalidade.",
+      "TirarEfeito": "Tirar efeito",
+      "TipoPf2e": "Tipo do bônus (PF2e)",
+      "NaoExiste": "não existe neste sistema",
+      "Descricao": "Descrição",
+      "DescricaoDica": "O que a condição faz, de onde veio, como termina... Aparece no chat e na ficha.",
+      "AplicarSel": "Aplicar nos selecionados",
+      "RemoverSel": "Remover dos selecionados",
+      "Duplicar": "Duplicar",
+      "Apagar": "Apagar",
+      "ApagarPergunta": "Apagar a condição <b>{nome}</b>? Onde ela já está aplicada, o efeito continua até ser removido.",
+      "ImportarPergunta": "O arquivo tem {n} condição(ões). Juntar com as atuais (as iguais são trocadas) ou substituir todas?",
+      "Juntar": "Juntar",
+      "Substituir": "Substituir todas"
+    },
+    "Aviso": {
+      "SoMestre": "Só o mestre cria e edita condições.",
+      "SemTokens": "Selecione um ou mais tokens na cena.",
+      "ArquivoInvalido": "Arquivo inválido: não é um JSON de condições.",
+      "ArquivoVazio": "O arquivo não tem condições.",
+      "Importadas": "{n} condição(ões) adicionada(s).",
+      "NaoAchou": "Condição não encontrada: {nome}"
+    },
+    "Chat": {
+      "Turnos": "{n} turnos",
+      "AteRemover": "até ser removida",
+      "Terminou": "A condição terminou.",
+      "Removida": "A condição foi removida."
+    },
+    "Config": {
+      "editor": {
+        "nome": "Condições",
+        "botao": "Abrir as condições",
+        "dica": "Criar, editar, importar e exportar as condições (também pelo botão nos controles dos tokens)."
+      },
+      "modo": {
+        "nome": "Menu de condições do token",
+        "dica": "Mostrar as suas junto com as do sistema, ou só as suas (a de Morto continua, para o combate).",
+        "junto": "As minhas e as do sistema",
+        "minhas": "Só as minhas"
+      },
+      "anunciar": {
+        "nome": "Avisar no chat",
+        "dica": "Mensagem quando uma condição entra ou sai, com os efeitos, a duração e a descrição.",
+        "todos": "Para todos",
+        "personagens": "Personagens para todos, NPCs só para o mestre",
+        "mestre": "Só para o mestre",
+        "nao": "Não avisar"
+      },
+      "anunciarFim": {
+        "nome": "Avisar quando sai",
+        "dica": "Quando avisar a saída da condição.",
+        "turnos": "Só quando os turnos acabam",
+        "todas": "Sempre (também ao desativar)"
+      },
+      "contador": {
+        "nome": "Número de turnos no token",
+        "dica": "Mostra quantos turnos faltam sobre o ícone da condição no token."
+      }
+    },
+    "Exemplo": {
+      "abencoado": {
+        "nome": "Abençoado",
+        "descricao": "Uma bênção protege e guia os golpes."
+      },
+      "inspirado": {
+        "nome": "Inspirado",
+        "descricao": "Motivado por um discurso ou uma canção."
+      },
+      "abalado": {
+        "nome": "Abalado",
+        "descricao": "O medo atrapalha o raciocínio e os reflexos."
+      },
+      "ferido": {
+        "nome": "Ferido",
+        "descricao": "Um ferimento que limita os movimentos até ser tratado."
+      },
+      "atento": {
+        "nome": "Atento",
+        "descricao": "Em alerta, observando tudo ao redor."
+      },
+      "adrenalina": {
+        "nome": "Adrenalina",
+        "descricao": "O corpo acelera no calor da luta."
+      },
+      "protegido": {
+        "nome": "Protegido",
+        "descricao": "Uma cobertura ou blindagem extra reduz o dano."
+      }
+    }
+  }
+}

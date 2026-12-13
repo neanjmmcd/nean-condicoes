@@ -1,0 +1,38 @@
+{
+  "id": "nean-condicoes",
+  "title": "Condições de Nean",
+  "description": "O mestre cria as próprias condições (nome, imagem, descrição, bônus, vantagem ou desvantagem e duração em turnos) e elas aparecem no menu de condições do token, em qualquer sistema. Ajustes prontos para D&D 5e, Pathfinder 2e e A Nova Ordem. Importa e exporta.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "NeaN World"
+    }
+  ],
+  "license": "LICENSE",
+  "readme": "README.md",
+  "url": "https://github.com/neanjmmcd/nean-condicoes",
+  "manifest": "https://raw.githubusercontent.com/neanjmmcd/nean-condicoes/main/module.json",
+  "download": "https://github.com/neanjmmcd/nean-condicoes/archive/refs/heads/main.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/nean-condicoes.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

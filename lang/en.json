@@ -1,0 +1,168 @@
+{
+  "NEAN_CONDICOES": {
+    "Titulo": "Nean Conditions",
+    "Grupo": {
+      "Geral": "General",
+      "ValorAtributo": "Ability score",
+      "TesteAtributo": "Ability checks",
+      "Resistencia": "Saving throws",
+      "Pericias": "Skills",
+      "PericiasPct": "Skills (%)",
+      "Penalidades": "Penalties (%)",
+      "Outros": "Other"
+    },
+    "Alvo": {
+      "Ataque": "Attacks",
+      "Dano": "Damage",
+      "CA": "Armor Class",
+      "Iniciativa": "Initiative",
+      "TodosTestes": "All ability checks",
+      "TodasResistencias": "All saving throws",
+      "TodasPericias": "All skills",
+      "Deslocamento": "Speed",
+      "Percepcao": "Perception",
+      "CDMagia": "Spell DC",
+      "Campo": "Sheet field (path)"
+    },
+    "Efeito": {
+      "Vantagem": "Advantage on {alvo}",
+      "Desvantagem": "Disadvantage on {alvo}"
+    },
+    "Modo": {
+      "Bonus": "Bonus / penalty",
+      "Vantagem": "Advantage",
+      "Desvantagem": "Disadvantage"
+    },
+    "TipoPf2e": {
+      "untyped": "Untyped",
+      "circumstance": "Circumstance",
+      "status": "Status",
+      "item": "Item"
+    },
+    "Duracao": {
+      "Livre": "Until removed",
+      "Turnos": "Turns",
+      "Texto": "Time (text)",
+      "Dica": {
+        "livre": "Stays on the token until someone removes it.",
+        "turnos": "In combat, counts down 1 at the start of each of the creature's turns. At zero the condition ends by itself. Out of combat the number stays put.",
+        "texto": "Just a reminder (15m, 1h, 1 day). It does not count down: remove it when time runs out."
+      }
+    },
+    "Editor": {
+      "Nova": "New",
+      "NovaNome": "New condition",
+      "Importar": "Import file",
+      "Exportar": "Export all",
+      "Vazio": "No conditions yet. Click New or start from the examples.",
+      "Exemplos": "Load examples",
+      "Sistema": "Ready-made options for {nome}.",
+      "SistemaGenerico": "No ready-made options for this system: use Sheet field for bonuses.",
+      "Escolha": "Pick a condition from the list or create a new one.",
+      "ResumoTurnos": "{n} turns",
+      "SemEfeito": "description only",
+      "Subir": "Move up",
+      "Descer": "Move down",
+      "Nome": "Name",
+      "Imagem": "Image",
+      "TrocarImagem": "Choose image",
+      "Cor": "Color",
+      "SemCor": "no color",
+      "Duracao": "Duration",
+      "Efeitos": "Effects on the sheet",
+      "AddEfeito": "Add effect",
+      "SemEfeitoDica": "No effect: the condition only shows the icon, the description and the duration.",
+      "EfeitosDica": "A positive value is a bonus, a negative one is a penalty. Advantage and disadvantage only show where the system has them.",
+      "EfeitosDicaGenerico": "This system has no ready-made options. Under Sheet field, type the path of the value (e.g. system.abilities.str.value) to add to it.",
+      "ValorDica": "Positive: bonus. Negative: penalty.",
+      "TirarEfeito": "Remove effect",
+      "TipoPf2e": "Bonus type (PF2e)",
+      "NaoExiste": "not in this system",
+      "Descricao": "Description",
+      "DescricaoDica": "What the condition does, where it came from, how it ends... Shown in chat and on the sheet.",
+      "AplicarSel": "Apply to selected",
+      "RemoverSel": "Remove from selected",
+      "Duplicar": "Duplicate",
+      "Apagar": "Delete",
+      "ApagarPergunta": "Delete the condition <b>{nome}</b>? Where it is already applied, the effect stays until removed.",
+      "ImportarPergunta": "The file has {n} condition(s). Merge with the current ones (same ones are replaced) or replace all?",
+      "Juntar": "Merge",
+      "Substituir": "Replace all"
+    },
+    "Aviso": {
+      "SoMestre": "Only the GM creates and edits conditions.",
+      "SemTokens": "Select one or more tokens on the scene.",
+      "ArquivoInvalido": "Invalid file: not a conditions JSON.",
+      "ArquivoVazio": "The file has no conditions.",
+      "Importadas": "{n} condition(s) added.",
+      "NaoAchou": "Condition not found: {nome}"
+    },
+    "Chat": {
+      "Turnos": "{n} turns",
+      "AteRemover": "until removed",
+      "Terminou": "The condition ended.",
+      "Removida": "The condition was removed."
+    },
+    "Config": {
+      "editor": {
+        "nome": "Conditions",
+        "botao": "Open the conditions",
+        "dica": "Create, edit, import and export conditions (also from the button in the token controls)."
+      },
+      "modo": {
+        "nome": "Token condition menu",
+        "dica": "Show yours together with the system's, or only yours (Dead stays, for combat).",
+        "junto": "Mine and the system's",
+        "minhas": "Only mine"
+      },
+      "anunciar": {
+        "nome": "Chat message",
+        "dica": "Message when a condition starts or ends, with effects, duration and description.",
+        "todos": "To everyone",
+        "personagens": "Characters to everyone, NPCs to the GM only",
+        "mestre": "GM only",
+        "nao": "No message"
+      },
+      "anunciarFim": {
+        "nome": "Message when it ends",
+        "dica": "When to announce that the condition ended.",
+        "turnos": "Only when the turns run out",
+        "todas": "Always (also when removed)"
+      },
+      "contador": {
+        "nome": "Turn count on the token",
+        "dica": "Shows how many turns are left over the condition icon on the token."
+      }
+    },
+    "Exemplo": {
+      "abencoado": {
+        "nome": "Blessed",
+        "descricao": "A blessing protects and guides the blows."
+      },
+      "inspirado": {
+        "nome": "Inspired",
+        "descricao": "Driven by a speech or a song."
+      },
+      "abalado": {
+        "nome": "Shaken",
+        "descricao": "Fear clouds thinking and reflexes."
+      },
+      "ferido": {
+        "nome": "Wounded",
+        "descricao": "An injury that limits movement until treated."
+      },
+      "atento": {
+        "nome": "Alert",
+        "descricao": "On guard, watching everything around."
+      },
+      "adrenalina": {
+        "nome": "Adrenaline",
+        "descricao": "The body speeds up in the heat of the fight."
+      },
+      "protegido": {
+        "nome": "Protected",
+        "descricao": "Cover or extra plating reduces damage."
+      }
+    }
+  }
+}

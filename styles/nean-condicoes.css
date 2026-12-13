@@ -1,0 +1,84 @@
+/* ---------------- Editor ---------------- */
+.nean-condicoes-editor .window-content { padding: 0; overflow: hidden; }
+.nean-condicoes-editor .nc-corpo { display: grid; grid-template-columns: 290px 1fr; height: 100%; min-height: 0; }
+
+.nean-condicoes-editor .nc-lateral {
+  display: flex; flex-direction: column; min-height: 0;
+  border-right: 1px solid var(--color-border, #444); background: rgba(0, 0, 0, 0.12);
+}
+.nean-condicoes-editor .nc-barra { display: flex; gap: 4px; padding: 8px; }
+.nean-condicoes-editor .nc-barra button:first-child { flex: 1; }
+.nean-condicoes-editor .nc-barra button:not(:first-child) { flex: 0 0 34px; }
+.nean-condicoes-editor .nc-lista { list-style: none; margin: 0; padding: 0 6px 6px; overflow-y: auto; flex: 1; }
+.nean-condicoes-editor .nc-item {
+  display: flex; align-items: center; gap: 8px; padding: 5px 6px; margin-bottom: 3px; cursor: pointer;
+  border: 1px solid transparent; border-left: 4px solid var(--nc-cor, transparent); border-radius: 5px;
+}
+.nean-condicoes-editor .nc-item:hover { background: rgba(255, 255, 255, 0.05); }
+.nean-condicoes-editor .nc-item.ativo { background: rgba(255, 255, 255, 0.08); border-color: var(--color-warm-2, #c9593f); border-left-color: var(--nc-cor, var(--color-warm-2, #c9593f)); }
+.nean-condicoes-editor .nc-item img { width: 34px; height: 34px; flex: 0 0 34px; object-fit: contain; border: 0; border-radius: 4px; background: rgba(0, 0, 0, 0.35); }
+.nean-condicoes-editor .nc-item-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.nean-condicoes-editor .nc-item-texto strong, .nean-condicoes-editor .nc-item-texto small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nean-condicoes-editor .nc-item-texto small { opacity: 0.7; font-size: 0.78rem; }
+.nean-condicoes-editor .nc-ordem { display: flex; flex-direction: column; opacity: 0; transition: opacity 0.15s; }
+.nean-condicoes-editor .nc-item:hover .nc-ordem { opacity: 1; }
+.nean-condicoes-editor .nc-ordem button { width: 22px; height: 16px; min-height: 0; padding: 0; line-height: 1; font-size: 0.7rem; border: 0; background: none; }
+.nean-condicoes-editor .nc-vazio { padding: 12px 6px; text-align: center; opacity: 0.85; display: flex; flex-direction: column; gap: 10px; }
+.nean-condicoes-editor .nc-sistema { margin: 0; padding: 6px 10px 8px; font-size: 0.75rem; opacity: 0.65; }
+
+.nean-condicoes-editor .nc-form { overflow-y: auto; padding: 12px 14px; min-height: 0; }
+.nean-condicoes-editor .nc-form fieldset { margin: 0 0 12px; padding: 8px 10px 10px; border-radius: 6px; }
+.nean-condicoes-editor .nc-form legend { padding: 0 6px; font-weight: bold; }
+.nean-condicoes-editor .nc-dica { font-size: 0.8rem; opacity: 0.7; margin: 6px 0 0; }
+.nean-condicoes-editor .nc-topo { display: flex; gap: 12px; margin-bottom: 12px; }
+.nean-condicoes-editor .nc-img {
+  flex: 0 0 96px; width: 96px; height: 96px; padding: 6px; border-radius: 8px;
+  border: 3px solid var(--nc-cor, var(--color-border, #555)); background: rgba(0, 0, 0, 0.35);
+}
+.nean-condicoes-editor .nc-img img { width: 100%; height: 100%; object-fit: contain; border: 0; }
+.nean-condicoes-editor .nc-topo-campos { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.nean-condicoes-editor .nc-linha { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 8px; }
+.nean-condicoes-editor .nc-junto { display: flex; gap: 6px; align-items: center; min-width: 0; }
+.nean-condicoes-editor .nc-junto input[type="text"] { flex: 1; min-width: 0; }
+.nean-condicoes-editor .nc-junto button { flex: 0 0 32px; }
+.nean-condicoes-editor .nc-junto input[type="color"] { flex: 0 0 60px; height: 28px; padding: 1px; }
+.nean-condicoes-editor .nc-check { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.nean-condicoes-editor .nc-duracoes { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.nean-condicoes-editor .nc-duracoes input[type="number"] { width: 60px; }
+.nean-condicoes-editor .nc-duracoes input[type="text"] { width: 120px; }
+
+.nean-condicoes-editor .nc-efeito { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+.nean-condicoes-editor .nc-efeito select[name="alvo"] { flex: 1 1 200px; min-width: 0; }
+.nean-condicoes-editor .nc-efeito select[name="modo"] { flex: 0 0 150px; }
+.nean-condicoes-editor .nc-efeito input[name="campo"] { flex: 1 1 160px; min-width: 0; font-family: monospace; }
+.nean-condicoes-editor .nc-efeito input[name="valor"] { flex: 0 0 64px; width: 64px; text-align: center; }
+.nean-condicoes-editor .nc-efeito button { flex: 0 0 30px; }
+.nean-condicoes-editor .nc-efeito.nc-erro select[name="alvo"] { outline: 2px solid #c0392b; }
+.nean-condicoes-editor .nc-unidade { opacity: 0.7; margin-left: -2px; }
+.nean-condicoes-editor .nc-add { width: auto; margin: 2px 0 8px; }
+.nean-condicoes-editor textarea { width: 100%; resize: vertical; min-height: 80px; font-family: inherit; }
+
+.nean-condicoes-editor .nc-rodape { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; }
+.nean-condicoes-editor .nc-rodape button { width: auto; flex: 0 0 auto; }
+.nean-condicoes-editor .nc-espaco { flex: 1; }
+.nean-condicoes-editor .nc-perigo:hover { border-color: #c0392b; color: #ff8a7a; }
+
+@media (max-width: 760px) {
+  .nean-condicoes-editor .nc-corpo { grid-template-columns: 1fr; grid-template-rows: 200px 1fr; }
+}
+
+/* ---------------- Menu de condições do token ---------------- */
+#token-hud .status-effects .effect-control.nean-condicao { box-shadow: inset 0 -3px 0 var(--nc-cor, transparent); }
+
+/* ---------------- Cartão no chat ---------------- */
+.nean-condicoes-cartao { border-left: 4px solid var(--nc-cor); padding-left: 8px; }
+.nean-condicoes-cartao header { display: flex; align-items: center; gap: 8px; }
+.nean-condicoes-cartao header img { width: 40px; height: 40px; object-fit: contain; border: 0; background: rgba(0, 0, 0, 0.6); border-radius: 6px; padding: 3px; }
+.nean-condicoes-cartao header div { display: flex; flex-direction: column; }
+.nean-condicoes-cartao header strong { font-size: 1.1em; }
+.nean-condicoes-cartao header span { opacity: 0.75; font-size: 0.85em; }
+.nean-condicoes-cartao .nc-efeitos { margin: 6px 0 4px; padding-left: 18px; }
+.nean-condicoes-cartao .nc-duracao { font-size: 0.9em; opacity: 0.85; margin: 4px 0; }
+.nean-condicoes-cartao .nc-descricao { margin-top: 4px; font-size: 0.92em; }
+.nean-condicoes-cartao .nc-descricao p { margin: 0 0 4px; }
+.nean-condicoes-cartao .nc-fim { margin-top: 4px; opacity: 0.85; font-style: italic; }
